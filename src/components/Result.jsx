@@ -1,8 +1,10 @@
+'use client'
+
 /**
  * Result.jsx - ECR-R 테스트 결과 페이지
- * 
+ *
  * @description 사용자의 애착 유형 결과를 시각화하고 유료 리포트 구매를 유도하는 페이지
- * 
+ *
  * @props
  * - results: 계산된 결과 객체
  * - onRestart: 테스트 재시작 함수
@@ -10,7 +12,7 @@
  * - showPDFPreview: PDF 미리보기 표시 여부
  * - showShareMenu: 공유 메뉴 표시 여부
  * - onToggleShare: 공유 메뉴 토글 함수
- * 
+ *
  * 디자인 시스템: Indigo/Purple 계열, 전문적이고 모던한 UI
  */
 

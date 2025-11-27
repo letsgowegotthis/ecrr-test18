@@ -1,8 +1,10 @@
+'use client'
+
 /**
  * Test.jsx - ECR-R 테스트 진행 화면
- * 
+ *
  * @description 36개 질문에 대한 7점 리커트 척도 응답을 수집하는 컴포넌트
- * 
+ *
  * @props
  * - questions: 질문 배열 (36개)
  * - answers: 현재 응답 객체 { questionId: value }
@@ -10,7 +12,7 @@
  * - onFinish: 완료 핸들러 () => void
  * - progress: 진행률 (0-100)
  * - canFinish: 완료 버튼 활성화 여부
- * 
+ *
  * 디자인 특징:
  * - 7점 척도 버튼 크기 차등 (1,7 가장 큼 → 4 가장 작음)
  * - Disagree(보라색) / Agree(청록색) 색상 구분

@@ -1,3 +1,5 @@
+'use client'
+
 /**
  * Intro.jsx - ECR-R 애착 유형 테스트 시작 화면
  * 
